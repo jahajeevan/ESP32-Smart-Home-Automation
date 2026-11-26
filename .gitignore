@@ -1,0 +1,25 @@
+# Arduino / ESP32 Build Artifacts
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+build/
+.arduino15/
+
+# PlatformIO
+.pio/
+.vscode/
+
+# Secrets & Credentials (Never commit Wi-Fi or HomeKit setup codes)
+secrets.h
+wifi_config.h
+*.env
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
